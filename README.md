@@ -1,6 +1,7 @@
 # AI Video Script Generator
 
 A modern React application that leverages the power of Google's Gemini AI to generate engaging video scripts in seconds.
+live deployment at https://video-script-generator-rho.vercel.app/
 
 ## Features
 
